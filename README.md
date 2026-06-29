@@ -154,7 +154,7 @@ Future research should focus less on binary classification and more on understan
 
 ⸻
 
-#Technologies Used
+Technologies Used
 
 * Python
 * Pandas
@@ -165,7 +165,7 @@ Future research should focus less on binary classification and more on understan
 * Jupyter Notebook
 
 
-#Future Directions
+Future Directions
 
 * Analyze the full ABIDE dataset
 * Explore neural networks and ensemble learning approaches
@@ -176,7 +176,7 @@ Future research should focus less on binary classification and more on understan
 
 
 
-#References
+References
 
 * Di Martino et al. (2014). The Autism Brain Imaging Data Exchange: Towards a large-scale evaluation of the intrinsic brain architecture in autism.
 * Hodges et al. (2020). Autism Spectrum Disorder: Definition, Epidemiology, Causes, and Clinical Evaluation.
